@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ameri-Tech Appliance Service | Appliance Repair, El Paso | Sample preview</title>
+<meta name="description" content="Sample preview site for Ameri-Tech Appliance Service, Inc., appliance repair in El Paso, TX. BBB A+ Accredited. City wide service. Call (915) 757-8324.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0f2a43; --navy-2:#17395a; --steel:#4d6072; --accent:#19b3c8; --accent-d:#0b7285; --red:#d8343a;
+    --ice:#eef5f8; --paper:#ffffff; --ink:#1b2733; --muted:#566573; --line:#d5e2ea;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--ice);color:var(--ink);font-family:"Barlow",system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;overflow-wrap:break-word;padding-bottom:84px}
+  @media(min-width:720px){body{padding-bottom:0}}
+  html[data-lang="en"] [lang="es"]{display:none !important}
+  html[data-lang="es"] [lang="en"]{display:none !important}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  a{color:var(--accent-d)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+  .sample{background:var(--navy);color:#dfeaf1;font-size:13px;text-align:center;padding:8px 14px;line-height:1.4}
+  .sample b{color:#7fe3f1}
+
+  .topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0}
+  .brand{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;letter-spacing:.5px;color:var(--navy);text-decoration:none;text-transform:uppercase;line-height:1.1}
+  .brand span{color:var(--red)}
+  .lang{display:inline-flex;flex:none;border:2px solid var(--navy);border-radius:6px;background:var(--paper);overflow:hidden}
+  .lang button{border:0;background:transparent;font:inherit;font-weight:700;font-size:13px;letter-spacing:1px;padding:7px 14px;cursor:pointer;color:var(--navy)}
+  .lang button:focus-visible{outline-offset:-3px}
+  .lang button[aria-pressed="true"]{background:var(--navy);color:#fff}
+
+  .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;
+    background-image:radial-gradient(circle at 85% 15%, rgba(25,179,200,.28), transparent 45%), repeating-linear-gradient(0deg, rgba(255,255,255,.04) 0 1px, transparent 1px 28px), repeating-linear-gradient(90deg, rgba(255,255,255,.04) 0 1px, transparent 1px 28px), linear-gradient(180deg,#17395a,#0f2a43)}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,var(--red) 0 33.3%,#fff 33.3% 66.6%,var(--accent) 66.6%)}
+  .hero .wrap{padding:48px 20px 60px;display:grid;gap:26px;align-items:center}
+  @media(min-width:800px){.hero .wrap{grid-template-columns:1.2fr .8fr}}
+  .eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700;color:var(--accent-d);margin:0 0 8px}
+  .hero .eyebrow,.area .eyebrow{color:#7fe3f1}
+  h1{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(42px,9vw,76px);line-height:.95;margin:0 0 14px;letter-spacing:.5px}
+  h1 em{font-style:normal;color:#7fe3f1}
+  .lede{font-size:clamp(17px,2.6vw,20px);color:#d3e0ea;max-width:540px;margin:0 0 24px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;font:inherit;font-weight:700;padding:15px 26px;border-radius:8px;text-decoration:none;font-size:16px;border:2px solid transparent;text-align:center;cursor:pointer}
+  .btn.primary{background:var(--accent);color:#06222b}
+  .btn.primary:hover{background:#3fcadc}
+  .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+  .btn.ghost:hover{background:rgba(255,255,255,.1)}
+  .badge{background:var(--paper);color:var(--ink);border-radius:12px;padding:22px;text-align:center;border-top:6px solid var(--accent);box-shadow:0 18px 40px rgba(0,0,0,.3)}
+  .badge .ap{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:64px;line-height:1;color:var(--navy)}
+  .badge .lbl{font-weight:700;font-size:14px;letter-spacing:2px;text-transform:uppercase;color:var(--accent-d);margin-top:4px}
+  .badge p{margin:8px 0 0;font-size:14.5px;color:var(--muted)}
+
+  section{padding:52px 0;border-bottom:1px solid var(--line)}
+  h2{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(28px,5vw,42px);line-height:1;margin:0 0 14px;color:var(--navy)}
+  p{margin:10px 0}
+  .grid{display:grid;gap:16px;grid-template-columns:1fr}
+  @media(min-width:640px){.grid.two{grid-template-columns:1fr 1fr}}
+  @media(min-width:800px){.grid.four{grid-template-columns:repeat(4,1fr)}}
+  @media(min-width:640px) and (max-width:799px){.grid.four{grid-template-columns:1fr 1fr}}
+  .card{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:10px;padding:20px 22px}
+  .card h3{font-family:"Barlow Condensed",sans-serif;font-size:24px;margin:0 0 6px;color:var(--navy);text-transform:uppercase}
+  .card .ico{font-size:30px;line-height:1;margin-bottom:8px}
+  .note{font-size:14.5px;color:var(--muted)}
+  .edit{display:inline-block;background:#e6f7fa;border:1px dashed var(--accent-d);border-radius:6px;padding:2px 8px;font-size:13.5px;color:var(--accent-d);font-weight:700}
+  .brands{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:16px 0 12px}
+  .brands li{background:var(--paper);border:2px solid var(--navy);border-radius:999px;padding:8px 18px;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:20px;letter-spacing:.5px;text-transform:uppercase;color:var(--navy)}
+  .area{background:var(--navy-2);color:#fff;border-radius:14px;padding:30px 24px}
+  .area h2{color:#fff}
+  .area ul{columns:2;list-style:none;padding:0;margin:14px 0 0;gap:20px}
+  .area li{padding:6px 0 6px 22px;position:relative;color:#dfeaf1;break-inside:avoid}
+  .area li::before{content:"";position:absolute;left:0;top:14px;width:10px;height:10px;background:var(--accent);border-radius:50%}
+  .hours{width:100%;border-collapse:collapse;margin:8px 0 0}
+  .hours th,.hours td{text-align:left;padding:9px 4px;border-bottom:1px solid var(--line);font-size:16px}
+  .hours th{font-weight:700;color:var(--navy);width:45%}
+  .hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+  .quote{background:var(--paper);border:2px solid var(--navy);border-radius:14px;padding:30px 24px;text-align:center}
+  .phone{font-family:"Barlow Condensed",sans-serif;font-size:clamp(34px,8vw,54px);color:var(--navy);text-decoration:none;font-weight:800;letter-spacing:1px}
+  .quote .cta-row{justify-content:center;margin-top:16px}
+  .quote .btn.ghost{color:var(--navy);border-color:var(--navy)}
+  .quote .btn.ghost:hover{background:rgba(15,42,67,.06)}
+  .qform{max-width:520px;margin:26px auto 0;text-align:left;border-top:1px solid var(--line);padding-top:22px}
+  .qform h3{font-family:"Barlow Condensed",sans-serif;font-size:24px;text-transform:uppercase;color:var(--navy);margin:0 0 4px}
+  .qform label{display:block;font-weight:700;font-size:14.5px;margin:14px 0 5px;color:var(--navy)}
+  .qform input,.qform textarea{width:100%;font:inherit;font-size:16px;padding:12px;border:2px solid var(--line);border-radius:8px;background:#fbfdfe;color:var(--ink)}
+  .qform input:focus,.qform textarea:focus{border-color:var(--accent-d);outline:none}
+  .qform textarea{min-height:96px;resize:vertical}
+  .qform .cta-row{justify-content:flex-start}
+  footer{background:var(--navy);color:#c3d2dd;text-align:center;padding:34px 20px;font-size:14.5px}
+  footer a{color:#7fe3f1}
+  .sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(238,245,248,.96);backdrop-filter:blur(6px);border-top:1px solid var(--line);display:flex;justify-content:center;gap:10px}
+  .sticky .btn{flex:1;max-width:220px}
+  .sticky .btn.ghost{color:var(--navy);border-color:var(--navy)}
+  @media(min-width:720px){.sticky{display:none}}
+</style>
+</head>
+<body>
+
+<div class="sample" role="note">
+  <span lang="en"><b>Sample preview</b> prepared for Ameri-Tech Appliance Service by RGF Global Ventures. Not the official site.</span>
+  <span lang="es"><b>Vista previa de muestra</b> preparada para Ameri-Tech Appliance Service por RGF Global Ventures. No es el sitio oficial.</span>
+</div>
+
+<div class="wrap">
+  <nav class="topbar" aria-label="Top">
+    <a class="brand" href="#top">Ameri-Tech <span>Appliance Service</span></a>
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+    </div>
+  </nav>
+</div>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow"><span lang="en">Appliance repair, El Paso, TX</span><span lang="es">Reparación de electrodomésticos, El Paso, TX</span></p>
+      <h1><span lang="en">Appliance down? <em>Call Ameri-Tech.</em></span><span lang="es">¿Falló su aparato? <em>Llame a Ameri-Tech.</em></span></h1>
+      <p class="lede">
+        <span lang="en">All major appliances repaired and serviced, with city wide service across El Paso. Call and tell us what is acting up.</span>
+        <span lang="es">Reparación y servicio de todos los electrodomésticos principales, con servicio en toda la ciudad de El Paso. Llame y cuéntenos qué está fallando.</span>
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="tel:+19157578324"><span lang="en">Call (915) 757-8324</span><span lang="es">Llamar (915) 757-8324</span></a>
+        <a class="btn ghost" href="#quote"><span lang="en">Request service</span><span lang="es">Pedir servicio</span></a>
+      </div>
+    </div>
+    <div class="badge" aria-label="BBB A+ Accredited">
+      <div class="ap">A+</div>
+      <div class="lbl"><span lang="en">BBB Accredited</span><span lang="es">Acreditado por BBB</span></div>
+      <p><span lang="en">Better Business Bureau rating</span><span lang="es">Calificación del Better Business Bureau</span></p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="services">
+    <p class="eyebrow"><span lang="en">Services</span><span lang="es">Servicios</span></p>
+    <h2><span lang="en">What we repair</span><span lang="es">Lo que reparamos</span></h2>
+    <p><span lang="en">All major appliances repaired and serviced. Public listings mention these in particular:</span><span lang="es">Reparación y servicio de todos los electrodomésticos principales. Los listados públicos mencionan en particular:</span></p>
+    <div class="grid four">
+      <div class="card"><div class="ico" aria-hidden="true">🧺</div><h3><span lang="en">Washers</span><span lang="es">Lavadoras</span></h3><p><span lang="en">Washer repair and service.</span><span lang="es">Reparación y servicio de lavadoras.</span></p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🧊</div><h3><span lang="en">Refrigerators</span><span lang="es">Refrigeradores</span></h3><p><span lang="en">Refrigerator repair and service.</span><span lang="es">Reparación y servicio de refrigeradores.</span></p></div>
+      <div class="card"><div class="ico" aria-hidden="true">❄️</div><h3><span lang="en">Icemakers</span><span lang="es">Máquinas de hielo</span></h3><p><span lang="en">Icemaker repair and service.</span><span lang="es">Reparación y servicio de máquinas de hielo.</span></p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🍳</div><h3><span lang="en">Cooktops</span><span lang="es">Parrillas</span></h3><p><span lang="en">Cooktop installation.</span><span lang="es">Instalación de parrillas de cocina.</span></p></div>
+    </div>
+    <p class="note"><span lang="en">Have a different appliance? Call and ask.</span><span lang="es">¿Tiene otro aparato? Llame y pregunte.</span> <span class="edit"><span lang="en">Owner confirms the full service list before launch</span><span lang="es">El dueño confirma la lista completa de servicios antes del lanzamiento</span></span></p>
+  </section>
+
+  <section id="brands">
+    <p class="eyebrow"><span lang="en">Brands</span><span lang="es">Marcas</span></p>
+    <h2><span lang="en">Factory authorized service</span><span lang="es">Servicio autorizado de fábrica</span></h2>
+    <p><span lang="en">The business listing shows factory authorized service for these brands:</span><span lang="es">El listado del negocio indica servicio autorizado de fábrica para estas marcas:</span></p>
+    <ul class="brands">
+      <li>Whirlpool</li><li>Maytag</li><li>KitchenAid</li><li>Roper</li><li>Bosch</li><li>Jenn-Air</li>
+    </ul>
+    <p class="note"><span class="edit"><span lang="en">Owner confirms current brand authorizations</span><span lang="es">El dueño confirma las autorizaciones de marca vigentes</span></span></p>
+  </section>
+
+  <section id="area">
+    <div class="area">
+      <p class="eyebrow"><span lang="en">Service area</span><span lang="es">Área de servicio</span></p>
+      <h2><span lang="en">City wide service from Northeast El Paso</span><span lang="es">Servicio en toda la ciudad desde el noreste de El Paso</span></h2>
+      <p><span lang="en">Based at 4944 Grapeland Dr in Northeast El Paso, serving the whole city. Not sure if we reach you? Call and ask.</span><span lang="es">Con base en 4944 Grapeland Dr, en el noreste de El Paso, con servicio en toda la ciudad. ¿No sabe si llegamos a su zona? Llame y pregunte.</span></p>
+      <ul>
+        <li><span lang="en">Northeast El Paso, 79924</span><span lang="es">Noreste de El Paso, 79924</span></li>
+        <li><span lang="en">City wide, El Paso</span><span lang="es">Toda la ciudad de El Paso</span></li>
+        <li><span class="edit"><span lang="en">Owner confirms areas outside the city</span><span lang="es">El dueño confirma zonas fuera de la ciudad</span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="hours">
+    <div class="grid two">
+      <div class="card">
+        <p class="eyebrow"><span lang="en">Hours</span><span lang="es">Horario</span></p>
+        <h3><span lang="en">When to call</span><span lang="es">Cuándo llamar</span></h3>
+        <table class="hours">
+          <tr><th scope="row"><span lang="en">Monday</span><span lang="es">Lunes</span></th><td><span lang="en">8:00 am to 6:00 pm</span><span lang="es">8:00 am a 6:00 pm</span></td></tr>
+          <tr><th scope="row"><span lang="en">Tuesday to Sunday</span><span lang="es">Martes a domingo</span></th><td><span lang="en">Call for hours</span><span lang="es">Llame para confirmar horario</span></td></tr>
+        </table>
+        <p class="note"><span class="edit"><span lang="en">Owner confirms full weekly hours</span><span lang="es">El dueño confirma el horario semanal completo</span></span></p>
+      </div>
+      <div class="card">
+        <p class="eyebrow"><span lang="en">Location</span><span lang="es">Ubicación</span></p>
+        <h3><span lang="en">Find us</span><span lang="es">Encuéntrenos</span></h3>
+        <p>Ameri-Tech Appliance Service, Inc.<br>4944 Grapeland Dr<br>El Paso, TX 79924</p>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=4944+Grapeland+Dr%2C+El+Paso%2C+TX+79924" target="_blank" rel="noopener"><span lang="en">Open in Maps</span><span lang="es">Abrir en Mapas</span></a> &middot; <a href="tel:+19157578324">(915) 757-8324</a></p>
+        <p class="note"><a href="https://www.bbb.org/us/tx/el-paso/profile/washer-and-dryer-repair/ameri-tech-appliance-service-inc-0895-99121391" target="_blank" rel="noopener"><span lang="en">See the BBB profile (A+, Accredited)</span><span lang="es">Ver el perfil de BBB (A+, Acreditado)</span></a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote">
+    <div class="quote">
+      <p class="eyebrow"><span lang="en">Request service</span><span lang="es">Pedir servicio</span></p>
+      <h2><span lang="en">Tell us what is acting up</span><span lang="es">Cuéntenos qué está fallando</span></h2>
+      <p><span lang="en">Calling is the fastest way to reach us. Have the appliance brand and a short description of the problem ready.</span><span lang="es">Llamar es la forma más rápida de comunicarse. Tenga a la mano la marca del aparato y una breve descripción del problema.</span></p>
+      <p><a class="phone" href="tel:+19157578324">(915) 757-8324</a></p>
+      <div class="cta-row">
+        <a class="btn primary" href="tel:+19157578324"><span lang="en">📞 Call now</span><span lang="es">📞 Llamar ahora</span></a>
+      </div>
+
+      <form class="qform" id="qform" novalidate>
+        <h3><span lang="en">Or write up your request</span><span lang="es">O escriba su solicitud</span></h3>
+        <p class="note"><span lang="en">Fill this in and it opens a text message on your phone, ready to send. Nothing is stored on this site.</span><span lang="es">Llene estos datos y se abrirá un mensaje de texto en su teléfono, listo para enviar. Este sitio no guarda nada.</span></p>
+        <label for="q-name"><span lang="en">Your name</span><span lang="es">Su nombre</span></label>
+        <input id="q-name" name="name" type="text" autocomplete="name">
+        <label for="q-appliance"><span lang="en">Appliance and brand</span><span lang="es">Aparato y marca</span></label>
+        <input id="q-appliance" name="appliance" type="text">
+        <label for="q-zip"><span lang="en">Zip code</span><span lang="es">Código postal</span></label>
+        <input id="q-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="10">
+        <label for="q-issue"><span lang="en">What is happening?</span><span lang="es">¿Qué está pasando?</span></label>
+        <textarea id="q-issue" name="issue"></textarea>
+        <div class="cta-row" style="margin-top:16px">
+          <button class="btn ghost" type="submit"><span lang="en">💬 Open as text message</span><span lang="es">💬 Abrir como mensaje de texto</span></button>
+          <a class="btn primary" href="tel:+19157578324"><span lang="en">📞 Call instead</span><span lang="es">📞 Mejor llamar</span></a>
+        </div>
+        <p class="note"><span class="edit"><span lang="en">Texting to this number is not verified. Owner confirms. If you do not hear back, please call.</span><span lang="es">No está verificado que este número reciba textos. El dueño lo confirma. Si no recibe respuesta, por favor llame.</span></span></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p><strong>Ameri-Tech Appliance Service, Inc.</strong> &middot; 4944 Grapeland Dr, El Paso, TX 79924 &middot; <a href="tel:+19157578324">(915) 757-8324</a> &middot; BBB A+</p>
+  <p><span lang="en">Sample preview by <a href="https://rfinlay.github.io/rgf-holiday-launch/">RGF Global Ventures</a>, El Paso. Not the official site. Details shown are from public listings; the owner confirms everything before launch.</span><span lang="es">Vista previa de muestra por <a href="https://rfinlay.github.io/rgf-holiday-launch/">RGF Global Ventures</a>, El Paso. No es el sitio oficial. Los datos vienen de listados públicos; el dueño confirma todo antes del lanzamiento.</span></p>
+</footer>
+
+<div class="sticky">
+  <a class="btn primary" href="tel:+19157578324"><span lang="en">📞 Call</span><span lang="es">📞 Llamar</span></a>
+  <a class="btn ghost" href="#quote"><span lang="en">Request service</span><span lang="es">Pedir servicio</span></a>
+</div>
+
+<script>
+(function(){
+  var html=document.documentElement, KEY='lang';
+  function set(l){
+    l = l==='es' ? 'es' : 'en';
+    html.setAttribute('data-lang', l); html.setAttribute('lang', l);
+    document.querySelectorAll('[data-set-lang]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang')===l)); });
+    try{ localStorage.setItem(KEY,l); }catch(e){}
+  }
+  document.querySelectorAll('[data-set-lang]').forEach(function(b){ b.addEventListener('click', function(){ set(b.getAttribute('data-set-lang')); }); });
+  var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
+  if(!saved && /^es\b/i.test(navigator.language||'')) saved='es';
+  if(saved) set(saved);
+
+  var form=document.getElementById('qform');
+  if(form){
+    form.addEventListener('submit', function(ev){
+      ev.preventDefault();
+      var es = html.getAttribute('data-lang')==='es';
+      function v(id){ var el=document.getElementById(id); return el ? el.value.replace(/\s+/g,' ').trim() : ''; }
+      var parts=[es ? 'Solicitud de servicio (Ameri-Tech)' : 'Service request (Ameri-Tech)'];
+      if(v('q-name')) parts.push((es ? 'Nombre: ' : 'Name: ') + v('q-name'));
+      if(v('q-appliance')) parts.push((es ? 'Aparato: ' : 'Appliance: ') + v('q-appliance'));
+      if(v('q-zip')) parts.push((es ? 'Código postal: ' : 'Zip: ') + v('q-zip'));
+      if(v('q-issue')) parts.push((es ? 'Problema: ' : 'Issue: ') + v('q-issue'));
+      window.location.href = 'sms:+19157578324?&body=' + encodeURIComponent(parts.join('\n'));
+    });
+  }
+})();
+</script>
+</body>
+</html>
